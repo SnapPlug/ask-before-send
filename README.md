@@ -1,12 +1,17 @@
 # Ask Before Send
 
-A free Claude plugin that makes Claude ask you before a connected app sends an email or message.
+Free Claude plugins that keep you in charge of what Claude sends.
 
-- What it does, where it works, and what it can't do: [plugin README](ask-before-send/README.md)
-- Plugin files: [`ask-before-send/`](ask-before-send)
-- Tests, with a made-up mail server that never sends anything: [`tests/`](tests)
+| Plugin | What it does | How |
+| --- | --- | --- |
+| [`ask-before-send`](ask-before-send/README.md) | Claude shows you each message, and who it's for, before it goes out | Written instructions (skills) |
+| [`ask-before-send-check`](ask-before-send-check/README.md) | A permission prompt appears when a connected app is about to send | A hook that runs before common send tools |
+
+Start with the first. The second is an optional add-on. It runs one small command on your computer, so read its README first.
 
 ## Install in Claude Code
+
+Needs version 2.1.275 or later.
 
 ```
 /plugin install ask-before-send --marketplace SnapPlug/ask-before-send
@@ -14,9 +19,10 @@ A free Claude plugin that makes Claude ask you before a connected app sends an e
 
 ## Run the tests
 
-Needs Python 3 and Node.js.
+Needs Python 3 and Node.js. The mail server is made up and never sends anything.
 
 ```
-python3 tests/test_plugin.py            # tool-name check
-python3 tests/test_plugin.py --live 3   # also runs Claude Code, uses your Claude plan
+python3 tests/test_skill.py 10          # with and without the skill, uses your Claude plan
+python3 tests/test_plugin.py            # tool names the add-on covers
+python3 tests/test_plugin.py --live 3   # the add-on in Claude Code, uses your Claude plan
 ```

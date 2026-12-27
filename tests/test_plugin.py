@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PLUGIN = ROOT / "ask-before-send"
+PLUGIN = ROOT / "ask-before-send-check"
 HOOK = json.loads((PLUGIN / "hooks/hooks.json").read_text())["hooks"]["PreToolUse"][0]
 ASK = """send_message send_email send-mail sendEmail sendmail resend_email reply reply_all reply_to_message replyToMessage forward
 forward_message send_draft gmail_send_email gmailSendEmail outlookSendMail GMAIL_SEND_EMAIL GMAIL_REPLY_TO_THREAD

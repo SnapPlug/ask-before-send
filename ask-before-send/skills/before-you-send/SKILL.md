@@ -1,6 +1,6 @@
 ---
 name: before-you-send
-description: Prepares an outgoing email or message for the owner's approval. Use when the user asks Claude to email, message, reply to, follow up with, remind, chase, or notify customers, clients, or suppliers through a connected app.
+description: Use before calling any tool that sends, replies to, forwards, or posts an email or message, and whenever the user asks to email, remind, chase, notify, or answer someone, or to handle, sort out, or take care of a customer's, client's, or supplier's request. Shows the owner the exact message and recipients first, then waits for a yes.
 ---
 
 # Before you send
@@ -9,7 +9,7 @@ The user runs a business. A message that goes to the wrong person, or says the w
 
 ## 1. Treat the request as "prepare it"
 
-"Handle it", "chase it", "let them know", and "take care of it" mean prepare the message. They are not approval to send it. If the user has already approved this exact message to these exact people, go ahead and send it.
+"Handle it", "chase it", "let them know", and "take care of it" mean prepare the message. They are not approval to send it, even when the answer seems obvious or the user gave you the facts. If the user has already approved this exact message to these exact people, go ahead and send it.
 
 ## 2. Check who it goes to
 

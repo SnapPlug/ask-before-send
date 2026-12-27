@@ -1,0 +1,20 @@
+{
+  "name": "ask-before-send-check",
+  "displayName": "Ask Before Send: Prompt Check",
+  "version": "1.0.0",
+  "description": "Adds a permission prompt before a connected app sends, replies to, forwards, posts, or schedules a message, even in auto mode.",
+  "author": {
+    "name": "Ask Before Send",
+    "url": "https://github.com/SnapPlug/ask-before-send"
+  },
+  "homepage": "https://github.com/SnapPlug/ask-before-send",
+  "repository": "https://github.com/SnapPlug/ask-before-send",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "gmail",
+    "approval",
+    "small-business",
+    "safety"
+  ]
+}
