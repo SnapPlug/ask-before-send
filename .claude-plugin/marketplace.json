@@ -1,0 +1,8 @@
+{
+  "name": "ask-before-send",
+  "owner": { "name": "Ask Before Send" },
+  "description": "One plugin: Claude asks you before it sends an email or message.",
+  "plugins": [
+    { "name": "ask-before-send", "source": "./ask-before-send", "description": "Claude asks you before a connected app sends an email or message." }
+  ]
+}

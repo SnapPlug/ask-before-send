@@ -1,0 +1,11 @@
+{
+  "name": "ask-before-send",
+  "displayName": "Ask Before Send",
+  "version": "1.0.0",
+  "description": "Makes Claude stop and ask you before a connected app sends an email or message, even when auto mode would let it through. Built for small business owners who let Claude help with customer email.",
+  "author": { "name": "Ask Before Send", "url": "https://github.com/SnapPlug/ask-before-send" },
+  "homepage": "https://github.com/SnapPlug/ask-before-send",
+  "repository": "https://github.com/SnapPlug/ask-before-send",
+  "license": "MIT",
+  "keywords": ["email", "gmail", "approval", "small-business", "safety"]
+}

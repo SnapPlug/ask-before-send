@@ -1,0 +1,18 @@
+{
+  "description": "Ask the user before a connected app sends, replies to, forwards, posts, or schedules a message.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__.+__(?!.*__)(?!((?!(re)?[Ss]end|(RE)?SEND)[A-Za-z0-9]+[_-])*([Gg]et|GET|[Ll]ist|LIST|[Ss]earch|SEARCH|[Rr]ead|READ|[Ff]ind|FIND|[Ff]etch|FETCH|[Cc]ount|COUNT)([_-]|[A-Z][a-z]))(?!(?!.*([Ss]end|SEND)).*([Dd]raft|DRAFT))(?!.*([Mm]essage|MESSAGE)[_-]?([Dd]raft|DRAFT)$)(([A-Za-z0-9]+[_-])*((re)?send|sendmail|reply|forward|respond|post[_-]?message|schedule[_-]?([Mm]essage|[Ee]mail|[Ss]end)|(add|create)[_-](message|comment[_-]reply))([_-].*|[A-Z].*)?$|([A-Z0-9]+[_-])*((RE)?SEND|REPLY|FORWARD|RESPOND|POST_MESSAGE|SCHEDULE_(MESSAGE|EMAIL|SEND))([_-].*)?$|.*(Send|Reply|Forward|Respond|PostMessage|postMessage|ScheduleMessage|ScheduleEmail|ScheduleSend)([A-Z_-].*)?$)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/hooks/ask.json\"",
+            "timeout": 10,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}
