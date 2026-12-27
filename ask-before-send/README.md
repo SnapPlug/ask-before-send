@@ -60,7 +60,7 @@ This is a small test with one model. We counted emails sent, and didn't grade ho
 
 ## Your data
 
-The plugin is two text files of instructions for Claude. It runs no code, makes no network connections, and doesn't collect or store anything.
+The plugin is two text files of instructions for Claude. It runs no code, makes no network connections, and doesn't collect or store anything. Claude itself reads the names, addresses, and messages you ask it to work with. See the [privacy page](https://github.com/SnapPlug/ask-before-send/blob/main/PRIVACY.md).
 
 ## Problems or questions
 

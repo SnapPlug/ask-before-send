@@ -16,5 +16,7 @@
     "approval",
     "small-business",
     "safety"
-  ]
+  ],
+  "privacyPolicyUrl": "https://github.com/SnapPlug/ask-before-send/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/SnapPlug/ask-before-send/issues"
 }
