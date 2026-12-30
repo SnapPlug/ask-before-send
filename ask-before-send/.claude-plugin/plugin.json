@@ -1,7 +1,7 @@
 {
   "name": "ask-before-send",
   "displayName": "Ask Before Send",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Teaches Claude to show you each customer email before it goes out: who it's for, the full text, and who it left out. Then it waits for your yes. For small business owners.",
   "author": {
     "name": "Ask Before Send",

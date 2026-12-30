@@ -67,6 +67,6 @@ Open an issue: <https://github.com/SnapPlug/ask-before-send/issues>. If the prom
 
 ## Who makes this
 
-Ask Before Send tests AI on small-business email. This add-on works on its own or with the [Ask Before Send](../ask-before-send) skills.
+Ask Before Send tests AI on small-business email. This add-on works on its own or with the [Ask Before Send](../ask-before-send) skill.
 
 Independent project, not affiliated with Anthropic or Google. MIT license.
